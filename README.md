@@ -1,1 +1,1 @@
-<img src="https://raw.githubusercontent.com/irvingdayDreamer/irvingdayDreamer/2015eeae5b51a735649e76ba679f6513c985cbce/rose-calendar.svg" width="100%" alt="A pink pixel snake clears the board and returns home as Dream appears in a red-to-pink gradient." />
+<img src="https://raw.githubusercontent.com/irvingdayDreamer/irvingdayDreamer/1fbf5eb94c7b802872bf4a7f4a4cecdd0392c41b/rose-calendar.svg" width="100%" alt="A pink pixel snake clears the calendar and returns as the tiles light up to spell Dream." />
