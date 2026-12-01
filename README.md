@@ -1,1 +1,1 @@
-<img src="./rose-calendar.svg" width="100%" alt="Pink pixel snake on a simulated contribution grid with a black-to-rose gradient." />
+<img src="https://raw.githubusercontent.com/irvingdayDreamer/irvingdayDreamer/2015eeae5b51a735649e76ba679f6513c985cbce/rose-calendar.svg" width="100%" alt="A pink pixel snake clears the board and returns home as Dream appears in a red-to-pink gradient." />
